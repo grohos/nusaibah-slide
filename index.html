@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta property="og:title" content="NUSAIBYAH: Sang Perisai Rasulullah">
+<meta property="og:description" content="Kisah keberanian Nusaibah binti Ka’ab di medan Uhud. Sebuah inspirasi bagi setiap ibu dan wanita modern.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1464802686167-b939a67a06d1?q=80&w=1000"> <meta property="og:url" content="https://usernamekamu.github.io/nusaibah-legacy/">
+<meta property="og:type" content="website">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NUSAIBYAH: Perisai Hidup Rasulullah">
+<meta name="twitter:description" content="Keberanian bukan soal jenis kelamin. Keberanian adalah keputusan iman.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nusaibah - The Shield of Islam</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Plus+Jakarta+Sans:wght@300;500;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --emerald: #064e3b;
+            --gold: #d4af37;
+            --dark-bg: #0a0a0a;
+            --glass: rgba(255, 255, 255, 0.03);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            cursor: none; /* Hilangkan kursor asli untuk diganti kursor cahaya */
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--dark-bg);
+            color: #fff;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* --- MOUSE SPOTLIGHT EFFECT --- */
+        #cursor-glow {
+            position: fixed;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(197, 160, 89, 0.15) 0%, rgba(0,0,0,0) 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9999;
+            transform: translate(-50%, -50%);
+            transition: width 0.3s, height 0.3s;
+        }
+
+        #cursor-dot {
+            position: fixed;
+            width: 8px;
+            height: 8px;
+            background: var(--gold);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 10000;
+            transform: translate(-50%, -50%);
+        }
+
+        /* --- LAYOUT --- */
+        section {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 80px 10%;
+            overflow: hidden;
+        }
+
+        .hero {
+            text-align: center;
+            background: radial-gradient(circle at center, #064e3b22 0%, #0a0a0a 100%);
+        }
+
+        .hero h1 {
+            font-family: 'Cinzel Decorative', serif;
+            font-size: clamp(3rem, 10vw, 7rem);
+            color: var(--gold);
+            text-shadow: 0 0 30px rgba(212, 175, 55, 0.3);
+            margin-bottom: 20px;
+            letter-spacing: 15px;
+        }
+
+        /* --- CARDS & GLASSMORPHISM --- */
+        .glass-card {
+            background: var(--glass);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 40px;
+            margin: 20px;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .glass-card:hover {
+            border-color: var(--gold);
+            transform: scale(1.02);
+            background: rgba(197, 160, 89, 0.05);
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            width: 100%;
+        }
+
+        /* --- TEXT STYLES --- */
+        .gold-text { color: var(--gold); font-weight: 800; }
+        
+        .quote-large {
+            font-size: 2rem;
+            font-weight: 300;
+            line-height: 1.4;
+            max-width: 900px;
+            text-align: center;
+            position: relative;
+        }
+
+        /* --- SCROLL ANIMATION --- */
+        .reveal {
+            opacity: 0;
+            transform: translateY(80px);
+            transition: 1.2s all cubic-bezier(0.19, 1, 0.22, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- ACCENT SHAPES --- */
+        .shape {
+            position: absolute;
+            z-index: -1;
+            filter: blur(80px);
+            border-radius: 50%;
+        }
+
+        .shape-1 { width: 300px; height: 300px; background: var(--emerald); top: 10%; left: -100px; opacity: 0.3; }
+        .shape-2 { width: 400px; height: 400px; background: #92400e; bottom: 10%; right: -100px; opacity: 0.2; }
+
+        footer {
+            padding: 40px;
+            text-align: center;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="cursor-glow"></div>
+    <div id="cursor-dot"></div>
+
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+
+    <section class="hero">
+        <h1 class="reveal">NUSAIBAH</h1>
+        <p class="reveal gold-text" style="letter-spacing: 5px;">THE SHIELD OF PROPHET</p>
+    </section>
+
+    <section>
+        <div class="quote-large reveal">
+            “Jika hari ini kita bilang perempuan itu lemah, <br>
+            maka <span class="gold-text">sejarah Islam akan tertawa</span>.”
+        </div>
+    </section>
+
+    <section>
+        <h2 class="reveal gold-text" style="margin-bottom: 50px; font-size: 2.5rem;">TRAGEDI UHUD</h2>
+        <div class="grid-container">
+            <div class="glass-card reveal">
+                <h3>Posisi Awal</h3>
+                <p>Membawa air dan merawat yang terluka di garis belakang.</p>
+            </div>
+            <div class="glass-card reveal">
+                <h3>Titik Balik</h3>
+                <p>Saat formasi kacau, ia menghunus pedang & berdiri di depan Rasulullah ﷺ.</p>
+            </div>
+            <div class="glass-card reveal">
+                <h3>Pengakuan Langsung</h3>
+                <p>"Ke mana pun aku menoleh, aku melihat Nusaibah melindungiku."</p>
+            </div>
+        </div>
+    </section>
+
+    <section style="background: #000;">
+        <div class="reveal" style="text-align: center;">
+            <span style="font-size: 5rem; color: var(--gold); font-family: 'Cinzel Decorative';">12 LUKA</span>
+            <p style="max-width: 600px; margin: 20px auto;">Tubuhnya menjadi penghalang hidup. Ia tahu siapa yang ia lindungi. Ini bukan nekat, ini <strong>Ma'rifat</strong>.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="reveal gold-text">MEDAN PERANG HARI INI</h2>
+        <div class="grid-container">
+            <div class="glass-card reveal">
+                <h3 class="gold-text">Perang Nyata</h3>
+                <p>Fitnah zaman & sistem yang rusak di luar sana.</p>
+            </div>
+            <div class="glass-card reveal">
+                <h3 class="gold-text">Perang Sunyi</h3>
+                <p>Gawai, krisis adab, dan ideologi yang menyerang ruang keluarga.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="glass-card reveal" style="max-width: 800px; text-align: center;">
+            <p style="font-size: 1.5rem;">"Kalau ibu mau anak kuat, ibu harus berhenti minta dimengerti, dan <span class="gold-text">mulai memimpin</span>."</p>
+        </div>
+        <p class="reveal" style="margin-top: 40px; opacity: 0.7;">Peradaban besar lahir dari rahim yang berilmu & berani.</p>
+    </section>
+
+    <footer>
+        <p>Sekian Terimakasih</p>
+        <p style="margin-top: 10px;">&copy; 2026 NUSAIBAH LEGACY</p>
+    </footer>
+
+    <script>
+        // --- CUSTOM CURSOR LIGHT EFFECT ---
+        const glow = document.getElementById('cursor-glow');
+        const dot = document.getElementById('cursor-dot');
+
+        document.addEventListener('mousemove', (e) => {
+            glow.style.left = e.clientX + 'px';
+            glow.style.top = e.clientY + 'px';
+            dot.style.left = e.clientX + 'px';
+            dot.style.top = e.clientY + 'px';
+        });
+
+        // --- REVEAL ON SCROLL ---
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+
+        window.addEventListener("scroll", reveal);
+        reveal(); // Initial call
+    </script>
+</body>
+</html>
